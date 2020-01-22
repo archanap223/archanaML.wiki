@@ -12,4 +12,4 @@ These are the projects/case studies I have worked on as part of my PG Diploma in
 ### Advanced Regression 
 ### [Telecom Churn Case Study](https://github.com/archanap223/archanaML/blob/master/TelecomChurnGroupCS-DeveshArchana-v1.3%20(3).ipynb)
 ### [Stock Price Analysis](https://github.com/archanap223/archanaML/blob/master/StockPriceAnalysis.zip)
-###[Big Data using Hive](https://github.com/archanap223/archanaML/blob/master/NYCTaxiAnalysis.txt)
+### [Big Data using Hive](https://github.com/archanap223/archanaML/blob/master/NYCTaxiAnalysis.txt)
