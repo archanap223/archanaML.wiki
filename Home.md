@@ -5,11 +5,11 @@ These are the projects/case studies I have worked on as part of my PG Diploma in
 ## List of Projects
 ### EDA
 * [GDP Analysis](https://github.com/archanap223/archanaML/blob/master/GDPAnalysis.zip)
-* Credit EDA 
-### Linear Regression 
-### Clustering and PCA 
-### Lead Scoring Case study 
+* [Credit EDA](https://github.com/archanap223/archanaML/blob/master/EDAGroupProject.zip)
+### [Linear Regression](https://github.com/archanap223/archanaML/blob/master/LinearRegressionAssignment-Archana.ipynb) 
+### [Clustering and PCA](https://github.com/archanap223/archanaML/blob/master/ClusteringPCAAssignmentArchana.zip) 
+### [Lead Scoring Case Study](https://github.com/archanap223/archanaML/blob/master/LeadScoringCaseStudy_Devesh-Archana.zip) 
 ### Advanced Regression 
-### Telecom Churn Case Study
-### Stock Price Analysis using SQL
-### Big Data using Hive - NYC Taxi Data Analysis
+### [Telecom Churn Case Study](https://github.com/archanap223/archanaML/blob/master/TelecomChurnGroupCS-DeveshArchana-v1.3%20(3).ipynb)
+### [Stock Price Analysis](https://github.com/archanap223/archanaML/blob/master/StockPriceAnalysis.zip)
+###[Big Data using Hive](https://github.com/archanap223/archanaML/blob/master/NYCTaxiAnalysis.txt)
