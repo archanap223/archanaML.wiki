@@ -4,7 +4,7 @@ These are the projects/case studies I have worked on as part of my PG Diploma in
 
 ## List of Projects
 ### EDA
-* GDP Analysis
+* [GDP Analysis](https://github.com/archanap223/archanaML/blob/master/GDPAnalysis.zip)
 * Credit EDA 
 ### Linear Regression 
 ### Clustering and PCA 
