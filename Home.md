@@ -3,9 +3,8 @@
 These are the projects/case studies I have worked on as part of my PG Diploma in Data Sciences.
 
 ## List of Projects
-### EDA
-* [GDP Analysis](https://github.com/archanap223/archanaML/blob/master/GDPAnalysis.zip)
-* [Credit EDA](https://github.com/archanap223/archanaML/blob/master/EDAGroupProject.zip)
+### [GDP Analysis EDA](https://github.com/archanap223/archanaML/blob/master/GDPAnalysis.zip)
+### [Credit EDA](https://github.com/archanap223/archanaML/blob/master/EDAGroupProject.zip)
 ### [Linear Regression](https://github.com/archanap223/archanaML/blob/master/LinearRegressionAssignment-Archana.ipynb) 
 ### [Clustering and PCA](https://github.com/archanap223/archanaML/blob/master/ClusteringPCAAssignmentArchana.zip) 
 ### [Lead Scoring Case Study](https://github.com/archanap223/archanaML/blob/master/LeadScoringCaseStudy_Devesh-Archana.zip) 
